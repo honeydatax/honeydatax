@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
- ME AND ME AND ME
+ Nick Honeydatax’s 20th anniversary
 
  
 You can find me on the DISCORD channel COSMOS OS
